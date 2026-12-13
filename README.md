@@ -15,7 +15,7 @@
 
 [BTS On-Time Performance, 2022–2023 (Hugging Face)](https://huggingface.co/datasets/NunoBatista/bts-ontime-2022-2023)
 
-- 13 577 024 рейса, 20 исходных столбцов
+- 13 577 024 рейсa, 20 исходных столбцов
 - 17 авиакомпаний, 7163 маршрута
 - Доля нарушений в train – 23.37%
 
