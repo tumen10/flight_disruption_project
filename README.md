@@ -92,7 +92,7 @@ l2_leaf_reg = 3.0
 Для локального запуска из корня репозитория:
 
 ```bash
-jupyter notebook flight_disruption_final_report.ipynb
+jupyter notebook Project_final_part.ipynb
 ```
 
 По умолчанию `repeat_search = False`: используются результаты третьего этапа, сами модели обучаются заново. Для повторения экспериментов с отбором признаков и Optuna нужно установить `repeat_search = True`. Итоговая конфигурация в разделе 5 зафиксирована по результатам этапа 3.
